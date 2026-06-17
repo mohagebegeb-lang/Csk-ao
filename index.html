@@ -1,0 +1,29 @@
+Act as an expert frontend developer and UI/UX designer. Create a single, complete, and production-ready HTML page for an advanced "AI Multimedia Chatbot". 
+
+The chatbot interface must support inputs and expected simulated outputs for text, image generation, video generation/editing, and audio handling.
+
+### Technical & Architecture Requirements:
+1. Architecture: The code must be highly modular and well-commented so it can be easily integrated with a backend (like Node.js or Python) later. Combine clean HTML5, modern CSS (using CSS variables for easy theming), and vanilla JavaScript in a single file for easy testing.
+2. State Management & Security: 
+   - Include a secure "Settings" panel where users can input their API Key.
+   - Store the API key securely in browser `localStorage` or `sessionStorage`. 
+   - Ensure the API key is masked in the UI inputs.
+   - Include a placeholder JavaScript function (`async function callAIAPI()`) that demonstrates how to securely pull this key from storage and append it to a bearer token header for future API integration.
+
+### UI/UX Requirements:
+1. Layout: A modern, sleek, dark-themed dashboard. 
+   - Left Sidebar: Navigation (Chat, History, Settings, Media Gallery).
+   - Main Area: The active view based on sidebar selection. 
+   - Chat View: A clean scrollable message thread with a prominent, multi-functional input bar at the bottom.
+2. Multi-functional Input Bar:
+   - Must include quick-action buttons/icons for: "Generate Image", "Generate/Edit Video", and "Upload/Record Audio".
+   - A standard text input field for prompts.
+3. Chat Bubbles & Media Previews:
+   - Show distinct styling for User messages and AI responses.
+   - Implement elegant placeholder UI components for rich media responses (e.g., an image grid with a "Download" button, an HTML5 video player for generated videos, and an audio waveform/player placeholder).
+
+### Customization & Code Quality:
+- Use semantic HTML tags.
+- Use a modern, responsive flexbox/grid layout that looks great on both desktop and mobile.
+- Organize the JavaScript into logical modules or an object-oriented structure (e.g., UIController, StorageManager, APIService) to make it highly adaptable.
+- Provide clear comments indicating exactly where backend fetch requests should be plugged in.
